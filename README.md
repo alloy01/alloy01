@@ -1,134 +1,95 @@
-<div align="center">
+ <div align="center">
 
-# Ajeet Pratap Singh · `alloy01`
+# Ajeet Pratap Singh
+### `@alloy01`
 
-**I build things to understand how they work.**
+**Software developer interested in AI/ML and systems.**
 
-From full-stack applications to algorithms and computational simulations, I'm interested in building software, breaking down complex problems, and understanding the systems behind them.
+I enjoy understanding how things work, solving problems, and building software through experimentation.
 
-`TypeScript` · `React` · `Node.js` · `Python` · `Linux` · `DSA`
-
-*Build it. Break it. Understand it. Improve it.*
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github)](https://github.com/alloy01)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=flat-square&logo=leetcode)](https://leetcode.com/u/alloy01/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-0D1117?style=flat-square&logo=codeforces)](https://codeforces.com/profile/alloy01)
 
 </div>
 
 ---
 
-### `01 / What I'm Exploring`
+### About
 
-* **Software Engineering** — Building practical applications, APIs, and developer tools.
-* **Problem Solving** — Competitive programming, data structures, and algorithms.
-* **Computational Physics** — Using Python, NumPy, and Matplotlib to model motion, explore numerical methods, and turn equations into simulations.
-* **Systems** — Exploring Linux, networking, testing, and the infrastructure behind reliable software.
+- Building practical applications, APIs, and developer tools.
+- Exploring Machine Learning and computational problem-solving.
+- Practising Data Structures & Algorithms.
+- Interested in Linux, infrastructure, and understanding systems under the hood.
 
----
-
-### `02 / Tech Stack`
-
-<div align="center">
+### Technical Skills
 
 **Languages**
 
-<table>
-<tr>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB" /></td>
-</tr>
-</table>
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript)
+![Python](https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python)
+![C++](https://img.shields.io/badge/C++-0D1117?style=flat-square&logo=cpp)
 
 **Frontend**
 
-<table>
-<tr>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Tailwind-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Vite-0D1117?style=for-the-badge&logo=vite&logoColor=646CFF" /></td>
-</tr>
-</table>
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3)
+![React](https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss)
 
-**Backend**
+**Backend & Databases**
 
-<table>
-<tr>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=FFFFFF" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=009688" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/SQLite-0D1117?style=for-the-badge&logo=sqlite&logoColor=003B57" /></td>
-</tr>
-</table>
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=flat-square&logo=nodedotjs)
+![Express](https://img.shields.io/badge/Express-0D1117?style=flat-square&logo=express)
+![FastAPI](https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi)
+![REST APIs](https://img.shields.io/badge/REST_APIs-0D1117?style=flat-square)
+![Mongoose](https://img.shields.io/badge/Mongoose-0D1117?style=flat-square&logo=mongoose)
+![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite)
 
-**Tools**
+**Data & Machine Learning**
 
-<table>
-<tr>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Jest-0D1117?style=for-the-badge&logo=jest&logoColor=C21325" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032" /></td>
-<td style="border: 1px solid #8B949E; padding: 4px;"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" /></td>
-</tr>
-</table>
+![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=python)
 
-</div>
+**Tools & Systems**
 
----
+![Git](https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=flat-square&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=flat-square&logo=postman)
+![Jest](https://img.shields.io/badge/Jest-0D1117?style=flat-square&logo=jest)
+![Supertest](https://img.shields.io/badge/Supertest-0D1117?style=flat-square)
 
-### `03 / Selected Projects`
+### Selected Projects
 
-<div align="center">
+**[Veltro](https://github.com/alloy01/Veltro)**
 
-<table>
-<tr>
-<td style="border: 1px solid #8B949E; padding: 8px;">
-<a href="https://github.com/alloy01/Veltro">
-<img src="https://github-readme-stats.shion.dev/api/pin/?username=alloy01&repo=Veltro&theme=github_dark&hide_border=true&bg_color=0D1117" />
-</a>
-</td>
-<td style="border: 1px solid #8B949E; padding: 8px;">
-<a href="https://github.com/alloy01/dwarf">
-<img src="https://github-readme-stats.shion.dev/api/pin/?username=alloy01&repo=dwarf&theme=github_dark&hide_border=true&bg_color=0D1117" />
-</a>
-</td>
-</tr>
-</table>
+Inventory management application with authentication, CRUD operations, and inventory tracking.
 
-</div>
+`React` · `Node.js` · `Express` · `Mongoose`
+
+**[Dwarf](https://github.com/alloy01/dwarf)**
+
+A lightweight URL shortener built with Python, featuring persistent storage and API endpoints.
+
+`Python` · `FastAPI` · `SQLite`
+
+### Currently Exploring
+
+- Machine Learning fundamentals and model evaluation.
+- Regression, optimization, and learning algorithms.
+- Data Structures & Algorithms.
+- Software architecture and system internals.
+
+### Connect
+
+[![Email](https://img.shields.io/badge/Email-0D1117?style=flat-square&logo=gmail)](mailto:ajeettsingh51@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github)](https://github.com/alloy01)
 
 ---
 
-### `04 / Problem Solving`
-
 <div align="center">
-
-<a href="https://codeforces.com/profile/alloy01">
-<img src="https://img.shields.io/badge/Codeforces-0D1117?style=for-the-badge&logo=codeforces&logoColor=1F8ACB" />
-</a>
-&nbsp;
-<a href="https://leetcode.com/u/alloy01/">
-<img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116" />
-</a>
-
-<br/>
-
-<sub>Competitive programming · Data structures · Algorithms</sub>
-
-</div>
-
----
-
-### `05 / Connect`
-
-<div align="center">
-
-<a href="mailto:ajeettsingh51@gmail.com">
-<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-<br/><br/>
-
-**Curiosity → Code → Experiments → Better systems**
-
+<sub>Building software. Understanding systems. Learning continuously.</sub>
 </div>
