@@ -15,13 +15,6 @@ I enjoy understanding how things work, solving problems, and building software t
 
 ---
 
-### About
-
-- Building practical applications, APIs, and developer tools.
-- Exploring Machine Learning and computational problem-solving.
-- Practising Data Structures & Algorithms.
-- Interested in Linux, infrastructure, and understanding systems under the hood.
-
 ### Technical Skills
 
 **Languages**
@@ -75,13 +68,6 @@ Inventory management application with authentication, CRUD operations, and inven
 A lightweight URL shortener built with Python, featuring persistent storage and API endpoints.
 
 `Python` · `FastAPI` · `SQLite`
-
-### Currently Exploring
-
-- Machine Learning fundamentals and model evaluation.
-- Regression, optimization, and learning algorithms.
-- Data Structures & Algorithms.
-- Software architecture and system internals.
 
 ### Connect
 
